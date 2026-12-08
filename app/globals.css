@@ -1,26 +1,135 @@
-@import "tailwindcss";
+@font-face { font-family: Cinzel; src: url("/panna/fonts/font-1.ttf"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Cormorant Garamond"; src: url("/panna/fonts/font-6.ttf"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "Cormorant Garamond"; src: url("/panna/fonts/font-3.ttf"); font-style: italic; font-weight: 400 700; font-display: swap; }
+@font-face { font-family: Kalam; src: url("/panna/fonts/font-11.ttf"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Pinyon Script"; src: url("/panna/fonts/font-12.ttf"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Tiro Devanagari Hindi"; src: url("/panna/fonts/font-13.ttf"); font-weight: 400; font-display: swap; }
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
+:root { color-scheme: light only; }
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body { background: #4b252b; font-family: "Cormorant Garamond", Georgia, serif; }
+button { font: inherit; cursor: pointer; }
+.invitation-shell { min-height: 100dvh; display: flex; justify-content: center; align-items: center; }
+.invitation { --stage-width: min(100vw, 430px); width: min(100vw, 430px); height: 100dvh; max-height: 932px; position: relative; overflow: hidden; isolation: isolate; background: #f7e7cd; box-shadow: 0 0 55px #1f101a66; user-select: none; touch-action: pan-y; }
+.lake { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.cover, .book-stage, .book-page, .page-surface { position: absolute; inset: 0; }
+.book-stage { perspective: 1050px; }
+.book-page { transform-style: preserve-3d; backface-visibility: hidden; }
+.page-surface { overflow: hidden; background-size: cover; background-position: center; }
+.page-enter { z-index: 1; animation: page-arrive 660ms cubic-bezier(.21,.72,.25,1) both; }
+.page-leave { z-index: 2; pointer-events: none; transform-origin: 0 50%; animation: page-depart 660ms cubic-bezier(.58,.08,.2,.96) both; box-shadow: 12px 0 24px #432b2b20; }
+.page-leave::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 62%, #79564a55); opacity: 0; animation: paper-shadow 660ms ease both; pointer-events: none; }
+.turn-backward .page-leave { transform-origin: 100% 50%; animation-name: page-depart-back; }
+.turn-backward .page-enter { animation-name: page-arrive-back; }
+.turn-backward .page-leave::after { transform: scaleX(-1); }
+.scene-layer { position: absolute; height: auto; pointer-events: none; z-index: 3; }
+.layer-curtains, .layer-canopy { z-index: 12; }
+.layer-flowers, .layer-objects { z-index: 16; }
+.layer-lanterns { z-index: 19; transform-origin: 50% 0; animation: sway 5s ease-in-out infinite alternate; }
+.layer-lanterns:nth-child(even) { animation-delay: -2.8s; }
+.cover .scene-layer:not(.layer-canopy):not(.layer-flowers) { display: none; }
+.cover .layer-flowers { opacity: .9; }
+.cover-words { position: absolute; z-index: 22; width: 100%; top: 21%; text-align: center; color: #712e3e; }
+.cover-words p { font: 600 clamp(14px, 4vw, 18px) "Tiro Devanagari Hindi", serif; color: #a06d28; margin: 0 0 8px; }
+.cover-words h1 { margin: 0; display: flex; align-items: center; justify-content: center; gap: 12px; font: 400 clamp(44px, 14vw, 66px)/1 "Pinyon Script", cursive; text-shadow: 0 1px 0 #fff9e5; }
+.seal { position: absolute; z-index: 25; left: 50%; top: 55%; transform: translate(-50%, -50%); width: min(43%, 190px); padding: 0; border: 0; background: none; filter: drop-shadow(0 10px 11px #4c1c2588); transition: transform .35s cubic-bezier(.2,.8,.2,1), filter .35s ease; animation: seal-breathe 4s ease-in-out infinite; }
+.seal:hover { transform: translate(-50%, -50%) scale(1.06); }
+.seal:focus-visible, .nav button:focus-visible, .directions:focus-visible { outline: 2px solid #5d2b39; outline-offset: 4px; }
+.seal img { display: block; width: 100%; }
+.cover-opening { z-index: 40; pointer-events: none; animation: cover-reveal 760ms ease-in both; }
+.cover-opening .seal { animation: seal-open 720ms cubic-bezier(.2,.7,.2,1) both; }
+.cover-hint { position: absolute; z-index: 25; top: 70%; width: 100%; text-align: center; color: #956844; text-transform: uppercase; letter-spacing: .22em; font: 600 10px Cinzel, serif; }
+.hashtag { position: absolute; z-index: 25; bottom: 7%; width: 100%; text-align: center; font: 600 clamp(19px, 6vw, 28px) "Cormorant Garamond", serif; color: #89582e; }
+.arch { position: absolute; left: 7.04%; top: 9.4%; width: 85.92%; height: 62.73%; z-index: 8; display: flex; flex-direction: column; filter: drop-shadow(1px 2px 3px #7a421e55); }
+.arch-cap, .arch-foot { display: block; width: 100%; flex: none; }
+.arch-cap { height: 25.5%; }
+.arch-foot { height: 2.3%; }
+.arch-middle { flex: 1; background: url("/panna/arch-mid.webp") center / 100% 100% no-repeat; }
+.family-content, .event-content, .closing-content { position: absolute; z-index: 11; text-align: center; color: #402721; }
+.family-content { left: 12.2%; top: 23.3%; width: 75.6%; height: 44%; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.person { width: 100%; }
+.ganesh { position: absolute; z-index: 13; left: 44.5%; top: 17.1%; width: 11%; }
+.invocations { display: flex; width: 100%; justify-content: space-around; gap: 2px; font: 600 clamp(8px, 2.2vw, 12px)/1.3 "Tiro Devanagari Hindi", serif; color: #9c652e; }
+.invocations span { max-width: 30%; }
+.gold-rule { color: #ab7d3e; font-size: 11px; position: relative; margin: 5px auto 6px; width: 66%; display: flex; align-items: center; gap: 5px; }
+.gold-rule:before, .gold-rule:after { content: ""; height: 1px; flex: 1; background: linear-gradient(90deg, transparent, #ba9255); }
+.gold-rule:after { transform: rotate(180deg); }
+.welcome { max-width: 95%; margin: 2px 0; font: italic 500 clamp(10px, 3.1vw, 15px)/1.25 "Cormorant Garamond", serif; }
+.script-name { font: 400 clamp(34px, 10vw, 52px)/.9 "Pinyon Script", cursive; color: #823846; margin: 4px 0 2px; }
+.family-line { font: 500 clamp(9px, 2.6vw, 13px)/1.35 "Cormorant Garamond", serif; margin: 1px 0; white-space: nowrap; }
+.with { font-style: italic; margin: 1px 0 0; font-size: 14px; }
+.elephant { position: absolute; z-index: 18; bottom: 1.5%; width: 31%; }
+.elephant-left { left: 1%; }
+.elephant-right { right: 1%; transform: scaleX(-1); }
+.elephant img:first-child { display: block; width: 100%; }
+.elephant .trunk { position: absolute; width: 18%; right: 0; top: 0; }
+.event-content { left: 12.2%; top: 25%; width: 75.6%; }
+.event-content h1 { margin: 0; font: 600 clamp(18px, 5.2vw, 27px)/1.16 Cinzel, serif; letter-spacing: .035em; text-transform: uppercase; color: #833a4b; text-wrap: balance; }
+.event-content .gold-rule { margin-top: 5px; margin-bottom: 5px; }
+.event-date { font-size: clamp(13px, 3.7vw, 18px); font-weight: 600; margin: 0 0 4px; }
+.event-time { margin: 2px 0; line-height: 1.15; }
+.event-time span { display: block; color: #a47844; text-transform: uppercase; letter-spacing: .1em; font: 600 clamp(8px, 2.4vw, 12px) Cinzel, serif; }
+.event-time strong { font-size: clamp(13px, 3.5vw, 18px); font-weight: 500; }
+.venue { margin: 5px 0 0; font-size: clamp(14px, 4vw, 20px); font-weight: 600; }
+.address { margin: 0; font-size: clamp(12px, 3.3vw, 17px); }
+.directions { display: inline-flex; align-items: center; justify-content: center; gap: 5px; margin-top: 12px; border: 1px solid #d1b47a; border-radius: 20px; padding: 6px 13px; color: #fff9e9; text-decoration: none; background: linear-gradient(#c6a16b, #9c6b35); box-shadow: 0 3px 6px #5b381d5e, inset 0 1px #f7db9f; font: 600 clamp(9px, 2.5vw, 12px) Cinzel, serif; text-transform: uppercase; white-space: nowrap; transition: transform .2s, box-shadow .2s; }
+.directions svg { width: 12px; height: 12px; }
+.directions:hover { transform: translateY(-2px); box-shadow: 0 5px 10px #5b381d66, inset 0 1px #f7db9f; }
+.people { position: absolute; z-index: 17; width: 36%; max-height: 35%; object-fit: contain; object-position: bottom left; left: 0; bottom: 1.3%; }
+.easel { position: absolute; z-index: 20; right: 0; bottom: 1%; width: 26%; padding: 0; background: none; border: 0; }
+.easel img { width: 100%; display: block; }
+.easel > span { position: absolute; top: 24%; left: 12%; width: 77%; font: 700 clamp(8px, 2vw, 12px)/1.15 Kalam, cursive; color: #772b3a; transform: rotate(-2deg); }
+.easel { transition: transform .3s cubic-bezier(.2,.8,.2,1); transform-origin: bottom center; }
+.easel:hover { transform: rotate(-2deg) scale(1.035); }
+.closing-content { left: 14%; top: 27%; width: 72%; }
+.closing-content h1 { font: 400 clamp(42px, 11vw, 58px)/.86 "Pinyon Script", cursive; color: #813d4c; margin: 0; text-wrap: balance; }
+.closing-content .gold-rule { margin: 16px auto; }
+.closing-content h2 { font-size: clamp(17px, 5vw, 24px); margin: 0 0 20px; }
+.contact { display: block; margin: auto; padding: 10px 6px; max-width: 90%; border: 1px solid #cfba91; border-radius: 14px; text-decoration: none; color: #4b2d2a; font-size: clamp(14px, 4vw, 18px); font-weight: 700; }
+.contact b { color: #a35856; letter-spacing: .06em; }
+.nav { position: absolute; inset: 0; z-index: 30; pointer-events: none; }
+.nav button { pointer-events: auto; }
+.nav-button { position: absolute; top: 14px; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; border: 2px solid #e9c57d; background: radial-gradient(circle at 35% 20%, #ad4d5f, #692638); color: #fff8e7; box-shadow: 0 2px 5px #43202099, inset 0 1px #db969a; transition: transform .24s cubic-bezier(.2,.8,.2,1), box-shadow .24s; }
+.nav-button svg { width: 21px; height: 21px; }
+.nav-button .arrow-left { transform: rotate(180deg); }
+.nav-button:hover { transform: scale(1.08); box-shadow: 0 4px 10px #432020aa, inset 0 1px #db969a; }
+.nav-button:active { transform: scale(.95); }
+.previous { left: 12px; }
+.next { right: 12px; }
+.music-button { position: absolute; bottom: 12px; left: 12px; width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid #fffaf0; border-radius: 50%; background: #fff6eddf; color: #9c5360; box-shadow: 0 2px 9px #6c454533; transition: transform .2s, background .2s; }
+.music-button:hover { transform: scale(1.07); background: #fff9f1; }
+.equalizer { height: 16px; display: flex; align-items: center; gap: 2px; }
+.equalizer i { width: 2.5px; height: 6px; border-radius: 2px; background: currentColor; transform-origin: center; }
+.equalizer i:nth-child(2) { height: 12px; }
+.equalizer i:nth-child(3) { height: 16px; }
+.equalizer i:nth-child(4) { height: 9px; }
+.music-on .equalizer i { animation: equalize .65s ease-in-out infinite alternate; }
+.music-on .equalizer i:nth-child(2) { animation-delay: -.38s; }
+.music-on .equalizer i:nth-child(3) { animation-delay: -.17s; }
+.music-on .equalizer i:nth-child(4) { animation-delay: -.52s; }
+.page-dots { position: absolute; bottom: 13px; left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 5px; padding: 6px 10px; background: #fff8efdc; border-radius: 30px; }
+.page-dots button { border: none; padding: 0; width: 6px; height: 6px; border-radius: 10px; background: #c9b4a4; transition: width .35s cubic-bezier(.2,.8,.2,1), background .3s; }
+.page-dots button.active { width: 18px; background: #a05262; }
+.page-curl { position: absolute; right: -2px; bottom: -3px; width: 49px; height: 49px; border: none; background: linear-gradient(135deg, transparent 50%, #ae8b6c 51%, #fff5df 58%, #fffefa 78%); filter: drop-shadow(-2px -2px 2px #674a3a55); }
+.petals { position: absolute; z-index: 21; inset: 0; pointer-events: none; overflow: hidden; }
+.petals span { position: absolute; top: -30px; color: #f7cad3; text-shadow: 0 1px 2px #7b426e55; font-size: 13px; animation: float-down linear infinite; opacity: .65; }
+.petals span:nth-child(3n) { color: #fff8dd; }
+.petals span:nth-child(4n) { color: #de9aaa; }
+.quote-overlay { position: absolute; inset: 0; z-index: 40; width: 100%; border: 0; background: #481e2fdc; color: #fff2da; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 28px; text-align: center; padding: 40px; font: 700 26px/1.4 Kalam, cursive; animation: quote-appear .3s ease both; }
+.quote-overlay small { font: 500 12px Cinzel, serif; letter-spacing: .15em; text-transform: uppercase; }
+@keyframes sway { to { transform: rotate(1.8deg); } }
+@keyframes float-down { to { transform: translate(28px, 110vh) rotate(220deg); } }
+@keyframes page-depart { 0% { transform: rotateY(0) translateX(0); opacity: 1; } 76% { opacity: 1; } 100% { transform: rotateY(-88deg) translateX(-4%); opacity: 0; } }
+@keyframes page-depart-back { 0% { transform: rotateY(0) translateX(0); opacity: 1; } 76% { opacity: 1; } 100% { transform: rotateY(88deg) translateX(4%); opacity: 0; } }
+@keyframes page-arrive { from { transform: translateX(5%) scale(.985); opacity: .8; } to { transform: translateX(0) scale(1); opacity: 1; } }
+@keyframes page-arrive-back { from { transform: translateX(-5%) scale(.985); opacity: .8; } to { transform: translateX(0) scale(1); opacity: 1; } }
+@keyframes paper-shadow { 20% { opacity: .1; } 55% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes cover-reveal { 0%,20% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes seal-open { 0% { transform: translate(-50%, -50%) scale(1); opacity: 1; } 35% { transform: translate(-50%, -50%) scale(1.13) rotate(-7deg); opacity: 1; } 100% { transform: translate(-50%, -50%) scale(.55) rotate(15deg); opacity: 0; } }
+@keyframes seal-breathe { 50% { filter: drop-shadow(0 12px 16px #4c1c25a0); } }
+@keyframes equalize { to { transform: scaleY(.35); } }
+@keyframes quote-appear { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .invitation *, .invitation *::before, .invitation *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
+@media (min-width: 600px) { .invitation { height: min(100dvh, 844px); border-radius: 3px; } }
+@media (max-height: 680px) { .arch { top: 12%; height: 67%; } .event-content { top: 26%; } .family-content { top: 25%; } .ganesh { top: 18%; } }

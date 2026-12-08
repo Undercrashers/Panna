@@ -1,36 +1,11 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Panna wedding invitation recreation
 
-## Getting Started
+A mobile-first, seven-page wedding invitation for Vivaan and Kavya. On desktop the invitation stays centered at phone width.
 
-First, run the development server:
+Run `npm run dev` and open `http://localhost:3000`. Tap the wax seal, then use the arrows, page dots, keyboard arrow keys, or a horizontal swipe. The music button toggles the local track, each easel opens the ceremony couplet, and the directions buttons open Maps.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Open `/editor` and enter the temporary password `pass1234` to edit the cover, couple and family lines, blessings, all five ceremonies, dates and times, venues, map locations, couplets, closing contact, and media filenames. The server checks the password and sets an eight-hour HTTP-only cookie; use **Lock editor** to end the session. This is a temporary code-stored password, not production-grade authentication. Changes are saved automatically to the **current browser only** and update the embedded preview live. Use **Export JSON** for a portable backup and **Import JSON** on another browser. To publish changes for every guest, the exported content needs to be committed or connected to an authenticated backend; this demo does not expose a public write endpoint.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The invitation data and artwork placement are stored in `app/invitation-data.json`. All 189 image/audio assets from the public demo are copied into `public/panna/`; the 14 font files are in `public/panna/fonts/`. The download scripts in `scripts/` can refresh those public assets. The interactive implementation is in `app/page.tsx`, with responsive styles in `app/globals.css`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Artwork and invitation wording are reproduced from the public [Invifest Panna demo](https://invifest.in/demo/vivaan-kavya/) for this requested recreation.

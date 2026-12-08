@@ -1,0 +1,1774 @@
+{
+  "side": "groom",
+  "apiSlug": "vivaan-kavya",
+  "aangan": {
+    "inviteId": ""
+  },
+  "meta": {
+    "lang": "en",
+    "title": "Vivaan & Kavya | Wedding Invitation",
+    "description": "Shri Ganeshaya Namah. The Jhunjhunwala family invites you to the wedding celebrations of Vivaan & Kavya, 18 - 20 February 2027, Jaipur. #VivaanKiKavya",
+    "ogDescription": "18 - 20 February 2027 · Jaipur · #VivaanKiKavya",
+    "twitterDescription": "18 - 20 February 2027 · Jaipur · #VivaanKiKavya",
+    "image": "https://invifest.in/demo/vivaan-kavya/og-vivaan-kavya-v1.jpg",
+    "url": "https://invifest.in/demo/vivaan-kavya/",
+    "themeColor": "#f3e8d6",
+    "icon": "/demo/vivaan-kavya/assets/seal-vk-v1.webp",
+    "coverLake": "/demo/vivaan-kavya/assets/bg-lake.webp",
+    "coverSeal": "/demo/vivaan-kavya/assets/seal-vk-v1.webp",
+    "coverLogo": "/demo/vivaan-kavya/assets/logo-vk-gold-v1.webp",
+    "loaderMask": "url(/demo/vivaan-kavya/assets/logo-vk-gold-v1.webp)",
+    "coverCanopyL": "/demo/vivaan-kavya/assets/o-p2-13.webp",
+    "coverCanopyR": "/demo/vivaan-kavya/assets/o-p2-14.webp",
+    "coverFloorL": "/demo/vivaan-kavya/assets/o-p2-15.webp",
+    "coverFloorR": "/demo/vivaan-kavya/assets/o-p2-16.webp",
+    "loaderA": "Vivaan",
+    "loaderB": "Kavya"
+  },
+  "first": "Vivaan",
+  "second": "Kavya",
+  "hashtag": "#VivaanKiKavya",
+  "city": "Jaipur",
+  "host": "The Jhunjhunwala family",
+  "invocations": [
+    "श्री कुलदेव्यै नमः",
+    "श्री गणेशाय नमः",
+    "श्री हनुमते नमः"
+  ],
+  "welcome": "With immense joy in our hearts, the Jhunjhunwala family invites you to join us in celebrating the wedding of",
+  "couple": [
+    {
+      "name": "Vivaan",
+      "lines": [
+        "S/o Smt. Rekha & Shri Sanjay Jhunjhunwala",
+        "GS/o Smt. Kamla Devi & Shri Ramniwas Jhunjhunwala"
+      ]
+    },
+    {
+      "name": "Kavya",
+      "lines": [
+        "D/o Smt. Neha & Shri Alok Poddar",
+        "GD/o Smt. Shanti Devi & Shri Gopal Das Poddar"
+      ]
+    }
+  ],
+  "keepTogether": [
+    "Late",
+    "Smt.",
+    "Shri",
+    "Sh."
+  ],
+  "places": {
+    "chandni-bagh": {
+      "venue": "Chandni Bagh Lawns",
+      "address": [
+        "Civil Lines, Jaipur"
+      ],
+      "map": "Civil Lines, Jaipur, Rajasthan"
+    },
+    "jhunjhunwala-house": {
+      "venue": "Jhunjhunwala House",
+      "address": [
+        "C-Scheme, Jaipur"
+      ],
+      "map": "C-Scheme, Jaipur, Rajasthan"
+    },
+    "neelkamal-gardens": {
+      "venue": "Neelkamal Palace Gardens",
+      "address": [
+        "Amer Road, Jaipur"
+      ],
+      "map": "Amer Road, Jaipur, Rajasthan"
+    }
+  },
+  "events": [
+    {
+      "key": "tilak-sangeet",
+      "scene": "sangeet",
+      "ev": "Tilak & Sangeet",
+      "day": "Thursday",
+      "date": "18th February 2027",
+      "times": [
+        {
+          "label": "Tilak",
+          "time": "5:30 pm onwards"
+        },
+        {
+          "label": "Sangeet",
+          "time": "7:30 pm onwards"
+        }
+      ],
+      "place": "chandni-bagh",
+      "quote": [
+        "Naach, gaana aur masti ki raat,",
+        "Shuru karein yeh safar saath-saath!"
+      ]
+    },
+    {
+      "key": "mehendi",
+      "scene": "groom-mehendi",
+      "ev": "Mehendi",
+      "day": "Friday",
+      "date": "19th February 2027",
+      "times": [
+        {
+          "time": "11:00 am onwards"
+        }
+      ],
+      "place": "jhunjhunwala-house",
+      "quote": [
+        "Mehendi ke rang, khushiyon ki barsaat,",
+        "Rang jaayein pyaar se sabke haath!"
+      ]
+    },
+    {
+      "key": "bhaat",
+      "scene": "bhaat",
+      "ev": "Bhaat",
+      "day": "Friday",
+      "date": "19th February 2027",
+      "times": [
+        {
+          "time": "4:00 pm onwards"
+        }
+      ],
+      "place": "jhunjhunwala-house",
+      "quote": [
+        "Rishton ki mithaas, apno ka pyaar,",
+        "Bhaat ki rasam, nanihaal ka dulaar!"
+      ]
+    },
+    {
+      "key": "haldi",
+      "scene": "groom-haldi",
+      "ev": "Haldi",
+      "day": "Saturday",
+      "date": "20th February 2027",
+      "times": [
+        {
+          "time": "10:00 am onwards"
+        }
+      ],
+      "place": "jhunjhunwala-house",
+      "quote": [
+        "Haldi ki holi, rangon ka saath,",
+        "Ab masti hogi aur peele honge haath!"
+      ]
+    },
+    {
+      "key": "wedding",
+      "scene": "varmala",
+      "ev": "Wedding",
+      "day": "Saturday",
+      "date": "20th February 2027",
+      "times": [
+        {
+          "label": "Varmala & Reception",
+          "time": "7:00 pm onwards"
+        }
+      ],
+      "place": "neelkamal-gardens",
+      "quote": [
+        "Aakhir mein dhol, shehnai aur baraat,",
+        "Do dilon ka forever wala saath!"
+      ]
+    }
+  ],
+  "closing": {
+    "title": "Awaiting Your Presence",
+    "groups": [
+      [
+        "Jhunjhunwala Family"
+      ]
+    ],
+    "calls": [
+      {
+        "name": "Sanjay Jhunjhunwala",
+        "phone": "95744 86049"
+      }
+    ]
+  },
+  "music": "lib:audio/songs/tum-prem-ho-flute-v1.mp3",
+  "files": {
+    "lake": "bg-lake.webp",
+    "logo": "logo-vk-gold-v1.webp",
+    "seal": "seal-vk-v1.webp",
+    "archCap": "arch-cap.webp",
+    "archMid": "arch-mid.webp",
+    "archFoot": "arch-foot.webp",
+    "easel": "easel.webp",
+    "ganesh": "ganesh-icon.webp"
+  },
+  "strings": {
+    "coverAria": "The invitation, sealed",
+    "coverKicker": "॥ शुभ विवाह ॥",
+    "sealAria": "Tap the seal to open the invitation",
+    "coverHint": "Tap the seal to open",
+    "prevAria": "Previous page",
+    "nextAria": "Next page",
+    "curlAria": "Turn the page",
+    "turnHint": "Swipe, or tap the arrow, to turn the page",
+    "musicPlay": "Play the music",
+    "musicPause": "Pause the music",
+    "quoteAria": "The couplet",
+    "quoteClose": "tap anywhere to close",
+    "easelAria": "Read the couplet",
+    "mapGo": "Get Directions",
+    "mapOpening": "Opening Maps",
+    "with": "with",
+    "backShubh": "॥ शुभमस्तु ॥",
+    "backThanks": "Thank you",
+    "backLine": "for blessing our new beginning",
+    "backSign": "With love, {host}",
+    "namasteAlt": "{first} and {second}, hands folded",
+    "logoAlt": "{first} & {second}"
+  },
+  "scenes": {
+    "p2": {
+      "tone": "#85344a",
+      "petals": [
+        "#ffffff",
+        "#f7d3db",
+        "#f2c46d"
+      ]
+    },
+    "p8": {
+      "tone": "#85344a",
+      "petals": [
+        "#f3b3c1",
+        "#ffffff",
+        "#f2c46d"
+      ]
+    },
+    "back": {
+      "petals": [
+        "#f3b3c1",
+        "#ffffff",
+        "#f2c46d"
+      ]
+    },
+    "sangeet": {
+      "tone": "#85344a",
+      "petals": [
+        "#f2a2b4",
+        "#fbd2dc",
+        "#ffffff"
+      ],
+      "fx": "sangeet"
+    },
+    "groom-mehendi": {
+      "tone": "#44582c",
+      "petals": [
+        "#ffffff",
+        "#f3d576",
+        "#cfe0c3"
+      ],
+      "fx": "mehendi"
+    },
+    "bhaat": {
+      "tone": "#44582c",
+      "petals": [
+        "#fde3a0",
+        "#ffffff",
+        "#f5c0cb"
+      ],
+      "fx": "bhaat"
+    },
+    "groom-haldi": {
+      "tone": "#44582c",
+      "petals": [
+        "#f5bf3a",
+        "#ffffff",
+        "#ffe08a"
+      ],
+      "fx": "haldi"
+    },
+    "varmala": {
+      "tone": "#85344a",
+      "petals": [
+        "#ef93a7",
+        "#fce0e6",
+        "#ffffff"
+      ],
+      "fx": "varmala"
+    }
+  },
+  "layers": {
+    "frame": 1254,
+    "art": {
+      "easel": {
+        "src": "easel.webp",
+        "w": 520,
+        "h": 1067
+      },
+      "ppl-sangeet": {
+        "src": "ppl-sangeet-vk-v1.webp",
+        "w": 1080,
+        "h": 1010
+      },
+      "ppl-varmala": {
+        "src": "ppl-varmala-vk-v1.webp",
+        "w": 1080,
+        "h": 1019
+      },
+      "ppl-bhaat": {
+        "src": "ppl-bhaat-vk-v1.webp",
+        "w": 1080,
+        "h": 1013
+      },
+      "ppl-groom-haldi": {
+        "src": "ppl-groom-haldi-vk-v1.webp",
+        "w": 1069,
+        "h": 1080
+      },
+      "ppl-groom-mehendi": {
+        "src": "ppl-groom-mehendi-vk-v1.webp",
+        "w": 1080,
+        "h": 1079
+      },
+      "bg-lake": {
+        "src": "bg-lake.webp",
+        "w": 1024,
+        "h": 1536
+      },
+      "ele-body": {
+        "src": "ele-body.webp",
+        "w": 560,
+        "h": 461
+      },
+      "ele-trunk": {
+        "src": "ele-trunk.webp",
+        "w": 102,
+        "h": 351,
+        "x": 457.4,
+        "y": 0.9,
+        "bw": 101.7,
+        "bh": 349.7,
+        "pivot": [
+          0.064,
+          0.256
+        ]
+      },
+      "ele-tusk": {
+        "src": "ele-tusk.webp",
+        "w": 77,
+        "h": 69,
+        "x": 445.3,
+        "y": 146.7,
+        "bw": 76.6,
+        "bh": 68.4
+      },
+      "namaste": {
+        "src": "namaste-vk-v1.webp",
+        "w": 740,
+        "h": 1200
+      }
+    },
+    "decor": {
+      "sangeet": [
+        {
+          "src": "o-sangeet-00.webp",
+          "cls": "curtains",
+          "x": 447,
+          "y": 2,
+          "w": 90,
+          "h": 129
+        },
+        {
+          "src": "o-sangeet-01.webp",
+          "cls": "curtains",
+          "x": 1065,
+          "y": 21,
+          "w": 72,
+          "h": 145
+        },
+        {
+          "src": "o-sangeet-02.webp",
+          "cls": "curtains",
+          "x": 0,
+          "y": 26,
+          "w": 297,
+          "h": 904
+        },
+        {
+          "src": "o-sangeet-03.webp",
+          "cls": "curtains",
+          "x": 365,
+          "y": 42,
+          "w": 79,
+          "h": 125
+        },
+        {
+          "src": "o-sangeet-04.webp",
+          "cls": "curtains",
+          "x": 1141,
+          "y": 60,
+          "w": 64,
+          "h": 200
+        },
+        {
+          "src": "o-sangeet-05.webp",
+          "cls": "curtains",
+          "x": 1195,
+          "y": 170,
+          "w": 59,
+          "h": 130
+        },
+        {
+          "src": "o-sangeet-06.webp",
+          "cls": "curtains",
+          "x": 1227,
+          "y": 357,
+          "w": 27,
+          "h": 68
+        },
+        {
+          "src": "o-sangeet-07.webp",
+          "cls": "curtains",
+          "x": 1177,
+          "y": 497,
+          "w": 77,
+          "h": 269
+        },
+        {
+          "src": "o-sangeet-08.webp",
+          "cls": "lanterns",
+          "x": 390,
+          "y": 122,
+          "w": 56,
+          "h": 96
+        },
+        {
+          "src": "o-sangeet-09.webp",
+          "cls": "lanterns",
+          "x": 289,
+          "y": 168,
+          "w": 53,
+          "h": 191
+        },
+        {
+          "src": "o-sangeet-10.webp",
+          "cls": "lanterns",
+          "x": 194,
+          "y": 202,
+          "w": 68,
+          "h": 118
+        },
+        {
+          "src": "o-sangeet-11.webp",
+          "cls": "lanterns",
+          "x": 1169,
+          "y": 270,
+          "w": 41,
+          "h": 88
+        },
+        {
+          "src": "o-sangeet-12.webp",
+          "cls": "lanterns",
+          "x": 46,
+          "y": 358,
+          "w": 70,
+          "h": 134
+        },
+        {
+          "src": "o-sangeet-13.webp",
+          "cls": "lanterns",
+          "x": 1163,
+          "y": 404,
+          "w": 48,
+          "h": 74
+        },
+        {
+          "src": "o-sangeet-14.webp",
+          "cls": "tall",
+          "x": 129,
+          "y": 942,
+          "w": 86,
+          "h": 120
+        },
+        {
+          "src": "o-sangeet-15.webp",
+          "cls": "tall",
+          "x": 881,
+          "y": 959,
+          "w": 137,
+          "h": 200
+        },
+        {
+          "src": "o-sangeet-16.webp",
+          "cls": "tall",
+          "x": 1120,
+          "y": 959,
+          "w": 134,
+          "h": 295
+        },
+        {
+          "src": "o-sangeet-17.webp",
+          "cls": "tall",
+          "x": 9,
+          "y": 1012,
+          "w": 97,
+          "h": 183
+        },
+        {
+          "src": "o-sangeet-18.webp",
+          "cls": "boxes",
+          "x": 1011,
+          "y": 988,
+          "w": 123,
+          "h": 120
+        },
+        {
+          "src": "o-sangeet-19.webp",
+          "cls": "boxes",
+          "x": 80,
+          "y": 1016,
+          "w": 213,
+          "h": 92
+        },
+        {
+          "src": "o-sangeet-20.webp",
+          "cls": "objects",
+          "x": 988,
+          "y": 961,
+          "w": 30,
+          "h": 116
+        },
+        {
+          "src": "o-sangeet-21.webp",
+          "cls": "objects",
+          "x": 1029,
+          "y": 982,
+          "w": 110,
+          "h": 35
+        },
+        {
+          "src": "o-sangeet-22.webp",
+          "cls": "objects",
+          "x": 948,
+          "y": 998,
+          "w": 13,
+          "h": 48
+        },
+        {
+          "src": "o-sangeet-23.webp",
+          "cls": "objects",
+          "x": 61,
+          "y": 1014,
+          "w": 27,
+          "h": 34
+        },
+        {
+          "src": "o-sangeet-24.webp",
+          "cls": "objects",
+          "x": 205,
+          "y": 1019,
+          "w": 22,
+          "h": 39
+        },
+        {
+          "src": "o-sangeet-25.webp",
+          "cls": "objects",
+          "x": 57,
+          "y": 1080,
+          "w": 297,
+          "h": 127
+        },
+        {
+          "src": "o-sangeet-26.webp",
+          "cls": "objects",
+          "x": 879,
+          "y": 1080,
+          "w": 291,
+          "h": 146
+        },
+        {
+          "src": "o-sangeet-27.webp",
+          "cls": "objects",
+          "x": 1235,
+          "y": 1206,
+          "w": 19,
+          "h": 38
+        },
+        {
+          "src": "o-sangeet-28.webp",
+          "cls": "objects",
+          "x": 1172,
+          "y": 1232,
+          "w": 37,
+          "h": 22
+        },
+        {
+          "src": "o-sangeet-29.webp",
+          "cls": "canopy",
+          "x": 0,
+          "y": 0,
+          "w": 685,
+          "h": 631,
+          "side": "l"
+        },
+        {
+          "src": "o-sangeet-30.webp",
+          "cls": "canopy",
+          "x": 914,
+          "y": 0,
+          "w": 340,
+          "h": 631,
+          "side": "r"
+        },
+        {
+          "src": "o-sangeet-31.webp",
+          "cls": "flowers",
+          "x": 0,
+          "y": 706,
+          "w": 426,
+          "h": 548,
+          "side": "l"
+        },
+        {
+          "src": "o-sangeet-32.webp",
+          "cls": "flowers",
+          "x": 789,
+          "y": 706,
+          "w": 465,
+          "h": 548,
+          "side": "r"
+        }
+      ],
+      "p2": [
+        {
+          "src": "o-p2-00.webp",
+          "cls": "lanterns",
+          "x": 970,
+          "y": 63,
+          "w": 69,
+          "h": 300
+        },
+        {
+          "src": "o-p2-01.webp",
+          "cls": "lanterns",
+          "x": 215,
+          "y": 84,
+          "w": 67,
+          "h": 263
+        },
+        {
+          "src": "o-p2-02.webp",
+          "cls": "lanterns",
+          "x": 392,
+          "y": 103,
+          "w": 27,
+          "h": 51
+        },
+        {
+          "src": "o-p2-03.webp",
+          "cls": "lanterns",
+          "x": 365,
+          "y": 173,
+          "w": 23,
+          "h": 125
+        },
+        {
+          "src": "o-p2-04.webp",
+          "cls": "lanterns",
+          "x": 881,
+          "y": 235,
+          "w": 20,
+          "h": 88
+        },
+        {
+          "src": "o-p2-05.webp",
+          "cls": "lanterns",
+          "x": 182,
+          "y": 265,
+          "w": 18,
+          "h": 111
+        },
+        {
+          "src": "o-p2-06.webp",
+          "cls": "lanterns",
+          "x": 1099,
+          "y": 339,
+          "w": 31,
+          "h": 96
+        },
+        {
+          "src": "o-p2-07.webp",
+          "cls": "lanterns",
+          "x": 177,
+          "y": 382,
+          "w": 31,
+          "h": 48
+        },
+        {
+          "src": "o-p2-08.webp",
+          "cls": "lanterns",
+          "x": 1177,
+          "y": 426,
+          "w": 36,
+          "h": 142
+        },
+        {
+          "src": "o-p2-09.webp",
+          "cls": "lanterns",
+          "x": 88,
+          "y": 449,
+          "w": 38,
+          "h": 109
+        },
+        {
+          "src": "o-p2-10.webp",
+          "cls": "objects",
+          "x": 989,
+          "y": 1042,
+          "w": 177,
+          "h": 189
+        },
+        {
+          "src": "o-p2-11.webp",
+          "cls": "objects",
+          "x": 62,
+          "y": 1050,
+          "w": 377,
+          "h": 188
+        },
+        {
+          "src": "o-p2-12.webp",
+          "cls": "objects",
+          "x": 976,
+          "y": 1206,
+          "w": 39,
+          "h": 32
+        },
+        {
+          "src": "o-p2-13.webp",
+          "cls": "canopy",
+          "x": 0,
+          "y": 0,
+          "w": 415,
+          "h": 598,
+          "side": "l"
+        },
+        {
+          "src": "o-p2-14.webp",
+          "cls": "canopy",
+          "x": 405,
+          "y": 0,
+          "w": 849,
+          "h": 559,
+          "side": "r"
+        },
+        {
+          "src": "o-p2-15.webp",
+          "cls": "flowers",
+          "x": 0,
+          "y": 695,
+          "w": 580,
+          "h": 559,
+          "side": "l"
+        },
+        {
+          "src": "o-p2-16.webp",
+          "cls": "flowers",
+          "x": 762,
+          "y": 683,
+          "w": 492,
+          "h": 571,
+          "side": "r"
+        }
+      ],
+      "varmala": [
+        {
+          "src": "o-varmala-00.webp",
+          "cls": "curtains",
+          "x": 535,
+          "y": 39,
+          "w": 65,
+          "h": 211
+        },
+        {
+          "src": "o-varmala-01.webp",
+          "cls": "curtains",
+          "x": 234,
+          "y": 51,
+          "w": 25,
+          "h": 50
+        },
+        {
+          "src": "o-varmala-02.webp",
+          "cls": "curtains",
+          "x": 413,
+          "y": 50,
+          "w": 119,
+          "h": 232
+        },
+        {
+          "src": "o-varmala-03.webp",
+          "cls": "curtains",
+          "x": 1095,
+          "y": 56,
+          "w": 73,
+          "h": 168
+        },
+        {
+          "src": "o-varmala-04.webp",
+          "cls": "curtains",
+          "x": 105,
+          "y": 58,
+          "w": 101,
+          "h": 187
+        },
+        {
+          "src": "o-varmala-05.webp",
+          "cls": "curtains",
+          "x": 1169,
+          "y": 71,
+          "w": 21,
+          "h": 87
+        },
+        {
+          "src": "o-varmala-06.webp",
+          "cls": "curtains",
+          "x": 608,
+          "y": 102,
+          "w": 21,
+          "h": 84
+        },
+        {
+          "src": "o-varmala-07.webp",
+          "cls": "curtains",
+          "x": 0,
+          "y": 188,
+          "w": 16,
+          "h": 106
+        },
+        {
+          "src": "o-varmala-08.webp",
+          "cls": "curtains",
+          "x": 58,
+          "y": 199,
+          "w": 44,
+          "h": 109
+        },
+        {
+          "src": "o-varmala-09.webp",
+          "cls": "curtains",
+          "x": 25,
+          "y": 237,
+          "w": 29,
+          "h": 48
+        },
+        {
+          "src": "o-varmala-10.webp",
+          "cls": "curtains",
+          "x": 1200,
+          "y": 362,
+          "w": 54,
+          "h": 445
+        },
+        {
+          "src": "o-varmala-11.webp",
+          "cls": "curtains",
+          "x": 0,
+          "y": 372,
+          "w": 61,
+          "h": 506
+        },
+        {
+          "src": "o-varmala-12.webp",
+          "cls": "lanterns",
+          "x": 259,
+          "y": 164,
+          "w": 35,
+          "h": 105
+        },
+        {
+          "src": "o-varmala-13.webp",
+          "cls": "lanterns",
+          "x": 587,
+          "y": 166,
+          "w": 34,
+          "h": 84
+        },
+        {
+          "src": "o-varmala-14.webp",
+          "cls": "lanterns",
+          "x": 216,
+          "y": 172,
+          "w": 30,
+          "h": 55
+        },
+        {
+          "src": "o-varmala-15.webp",
+          "cls": "lanterns",
+          "x": 555,
+          "y": 186,
+          "w": 26,
+          "h": 62
+        },
+        {
+          "src": "o-varmala-16.webp",
+          "cls": "lanterns",
+          "x": 323,
+          "y": 247,
+          "w": 38,
+          "h": 67
+        },
+        {
+          "src": "o-varmala-17.webp",
+          "cls": "lanterns",
+          "x": 58,
+          "y": 388,
+          "w": 37,
+          "h": 67
+        },
+        {
+          "src": "o-varmala-18.webp",
+          "cls": "lanterns",
+          "x": 1159,
+          "y": 461,
+          "w": 45,
+          "h": 84
+        },
+        {
+          "src": "o-varmala-19.webp",
+          "cls": "tall",
+          "x": 220,
+          "y": 969,
+          "w": 141,
+          "h": 162
+        },
+        {
+          "src": "o-varmala-20.webp",
+          "cls": "tall",
+          "x": 919,
+          "y": 994,
+          "w": 194,
+          "h": 251
+        },
+        {
+          "src": "o-varmala-21.webp",
+          "cls": "boxes",
+          "x": 219,
+          "y": 1066,
+          "w": 52,
+          "h": 45
+        },
+        {
+          "src": "o-varmala-22.webp",
+          "cls": "boxes",
+          "x": 238,
+          "y": 1105,
+          "w": 135,
+          "h": 140
+        },
+        {
+          "src": "o-varmala-23.webp",
+          "cls": "boxes",
+          "x": 878,
+          "y": 1151,
+          "w": 119,
+          "h": 90
+        },
+        {
+          "src": "o-varmala-24.webp",
+          "cls": "objects",
+          "x": 974,
+          "y": 1010,
+          "w": 24,
+          "h": 55
+        },
+        {
+          "src": "o-varmala-25.webp",
+          "cls": "objects",
+          "x": 214,
+          "y": 1025,
+          "w": 75,
+          "h": 111
+        },
+        {
+          "src": "o-varmala-26.webp",
+          "cls": "objects",
+          "x": 351,
+          "y": 1058,
+          "w": 63,
+          "h": 49
+        },
+        {
+          "src": "o-varmala-27.webp",
+          "cls": "objects",
+          "x": 1043,
+          "y": 1076,
+          "w": 61,
+          "h": 21
+        },
+        {
+          "src": "o-varmala-28.webp",
+          "cls": "objects",
+          "x": 904,
+          "y": 1108,
+          "w": 50,
+          "h": 56
+        },
+        {
+          "src": "o-varmala-29.webp",
+          "cls": "objects",
+          "x": 1069,
+          "y": 1108,
+          "w": 185,
+          "h": 134
+        },
+        {
+          "src": "o-varmala-30.webp",
+          "cls": "objects",
+          "x": 349,
+          "y": 1112,
+          "w": 25,
+          "h": 32
+        },
+        {
+          "src": "o-varmala-31.webp",
+          "cls": "objects",
+          "x": 328,
+          "y": 1144,
+          "w": 120,
+          "h": 102
+        },
+        {
+          "src": "o-varmala-32.webp",
+          "cls": "objects",
+          "x": 240,
+          "y": 1146,
+          "w": 58,
+          "h": 98
+        },
+        {
+          "src": "o-varmala-33.webp",
+          "cls": "objects",
+          "x": 960,
+          "y": 1151,
+          "w": 27,
+          "h": 21
+        },
+        {
+          "src": "o-varmala-34.webp",
+          "cls": "objects",
+          "x": 877,
+          "y": 1174,
+          "w": 32,
+          "h": 20
+        },
+        {
+          "src": "o-varmala-35.webp",
+          "cls": "objects",
+          "x": 1018,
+          "y": 1189,
+          "w": 34,
+          "h": 45
+        },
+        {
+          "src": "o-varmala-36.webp",
+          "cls": "objects",
+          "x": 957,
+          "y": 1219,
+          "w": 29,
+          "h": 20
+        },
+        {
+          "src": "o-varmala-37.webp",
+          "cls": "canopy",
+          "x": 0,
+          "y": 0,
+          "w": 806,
+          "h": 631,
+          "side": "l"
+        },
+        {
+          "src": "o-varmala-38.webp",
+          "cls": "canopy",
+          "x": 945,
+          "y": 0,
+          "w": 309,
+          "h": 631,
+          "side": "r"
+        },
+        {
+          "src": "o-varmala-39.webp",
+          "cls": "flowers",
+          "x": 0,
+          "y": 706,
+          "w": 461,
+          "h": 548,
+          "side": "l"
+        },
+        {
+          "src": "o-varmala-40.webp",
+          "cls": "flowers",
+          "x": 558,
+          "y": 706,
+          "w": 696,
+          "h": 548,
+          "side": "r"
+        }
+      ],
+      "bhaat": [
+        {
+          "src": "o-bhaat-00.webp",
+          "cls": "curtains",
+          "x": 0,
+          "y": 47,
+          "w": 236,
+          "h": 712
+        },
+        {
+          "src": "o-bhaat-01.webp",
+          "cls": "curtains",
+          "x": 238,
+          "y": 64,
+          "w": 27,
+          "h": 67
+        },
+        {
+          "src": "o-bhaat-02.webp",
+          "cls": "curtains",
+          "x": 107,
+          "y": 68,
+          "w": 17,
+          "h": 68
+        },
+        {
+          "src": "o-bhaat-03.webp",
+          "cls": "curtains",
+          "x": 1147,
+          "y": 150,
+          "w": 43,
+          "h": 56
+        },
+        {
+          "src": "o-bhaat-04.webp",
+          "cls": "curtains",
+          "x": 26,
+          "y": 334,
+          "w": 24,
+          "h": 71
+        },
+        {
+          "src": "o-bhaat-05.webp",
+          "cls": "curtains",
+          "x": 1238,
+          "y": 421,
+          "w": 16,
+          "h": 183
+        },
+        {
+          "src": "o-bhaat-06.webp",
+          "cls": "lanterns",
+          "x": 91,
+          "y": 74,
+          "w": 56,
+          "h": 192
+        },
+        {
+          "src": "o-bhaat-07.webp",
+          "cls": "lanterns",
+          "x": 484,
+          "y": 107,
+          "w": 57,
+          "h": 122
+        },
+        {
+          "src": "o-bhaat-08.webp",
+          "cls": "lanterns",
+          "x": 286,
+          "y": 126,
+          "w": 48,
+          "h": 219
+        },
+        {
+          "src": "o-bhaat-09.webp",
+          "cls": "lanterns",
+          "x": 571,
+          "y": 206,
+          "w": 34,
+          "h": 82
+        },
+        {
+          "src": "o-bhaat-10.webp",
+          "cls": "tall",
+          "x": 953,
+          "y": 934,
+          "w": 100,
+          "h": 233
+        },
+        {
+          "src": "o-bhaat-11.webp",
+          "cls": "tall",
+          "x": 1166,
+          "y": 1017,
+          "w": 88,
+          "h": 236
+        },
+        {
+          "src": "o-bhaat-12.webp",
+          "cls": "boxes",
+          "x": 73,
+          "y": 954,
+          "w": 199,
+          "h": 121
+        },
+        {
+          "src": "o-bhaat-13.webp",
+          "cls": "objects",
+          "x": 124,
+          "y": 851,
+          "w": 28,
+          "h": 51
+        },
+        {
+          "src": "o-bhaat-14.webp",
+          "cls": "objects",
+          "x": 957,
+          "y": 958,
+          "w": 36,
+          "h": 75
+        },
+        {
+          "src": "o-bhaat-15.webp",
+          "cls": "objects",
+          "x": 225,
+          "y": 1004,
+          "w": 38,
+          "h": 49
+        },
+        {
+          "src": "o-bhaat-16.webp",
+          "cls": "objects",
+          "x": 980,
+          "y": 1010,
+          "w": 262,
+          "h": 227
+        },
+        {
+          "src": "o-bhaat-17.webp",
+          "cls": "objects",
+          "x": 63,
+          "y": 1038,
+          "w": 484,
+          "h": 216
+        },
+        {
+          "src": "o-bhaat-18.webp",
+          "cls": "objects",
+          "x": 948,
+          "y": 1091,
+          "w": 27,
+          "h": 68
+        },
+        {
+          "src": "o-bhaat-19.webp",
+          "cls": "objects",
+          "x": 1166,
+          "y": 1227,
+          "w": 37,
+          "h": 14
+        },
+        {
+          "src": "o-bhaat-20.webp",
+          "cls": "canopy",
+          "x": 0,
+          "y": 0,
+          "w": 770,
+          "h": 651,
+          "side": "l"
+        },
+        {
+          "src": "o-bhaat-21.webp",
+          "cls": "canopy",
+          "x": 995,
+          "y": 0,
+          "w": 259,
+          "h": 651,
+          "side": "r"
+        },
+        {
+          "src": "o-bhaat-22.webp",
+          "cls": "flowers",
+          "x": 0,
+          "y": 706,
+          "w": 461,
+          "h": 548,
+          "side": "l"
+        },
+        {
+          "src": "o-bhaat-23.webp",
+          "cls": "flowers",
+          "x": 850,
+          "y": 706,
+          "w": 404,
+          "h": 548,
+          "side": "r"
+        }
+      ],
+      "groom-haldi": [
+        {
+          "src": "o-groom-haldi-00.webp",
+          "cls": "curtains",
+          "x": 0,
+          "y": 0,
+          "w": 213,
+          "h": 931
+        },
+        {
+          "src": "o-groom-haldi-01.webp",
+          "cls": "curtains",
+          "x": 1144,
+          "y": 47,
+          "w": 110,
+          "h": 348
+        },
+        {
+          "src": "o-groom-haldi-02.webp",
+          "cls": "curtains",
+          "x": 1181,
+          "y": 432,
+          "w": 73,
+          "h": 349
+        },
+        {
+          "src": "o-groom-haldi-03.webp",
+          "cls": "lanterns",
+          "x": 270,
+          "y": 52,
+          "w": 57,
+          "h": 184
+        },
+        {
+          "src": "o-groom-haldi-04.webp",
+          "cls": "lanterns",
+          "x": 147,
+          "y": 104,
+          "w": 67,
+          "h": 190
+        },
+        {
+          "src": "o-groom-haldi-05.webp",
+          "cls": "lanterns",
+          "x": 1070,
+          "y": 155,
+          "w": 40,
+          "h": 72
+        },
+        {
+          "src": "o-groom-haldi-06.webp",
+          "cls": "lanterns",
+          "x": 1121,
+          "y": 225,
+          "w": 48,
+          "h": 69
+        },
+        {
+          "src": "o-groom-haldi-07.webp",
+          "cls": "tall",
+          "x": 1156,
+          "y": 966,
+          "w": 98,
+          "h": 246
+        },
+        {
+          "src": "o-groom-haldi-08.webp",
+          "cls": "boxes",
+          "x": 0,
+          "y": 869,
+          "w": 98,
+          "h": 143
+        },
+        {
+          "src": "o-groom-haldi-09.webp",
+          "cls": "boxes",
+          "x": 212,
+          "y": 972,
+          "w": 147,
+          "h": 128
+        },
+        {
+          "src": "o-groom-haldi-10.webp",
+          "cls": "boxes",
+          "x": 979,
+          "y": 1009,
+          "w": 210,
+          "h": 138
+        },
+        {
+          "src": "o-groom-haldi-11.webp",
+          "cls": "objects",
+          "x": 0,
+          "y": 913,
+          "w": 573,
+          "h": 329
+        },
+        {
+          "src": "o-groom-haldi-12.webp",
+          "cls": "objects",
+          "x": 995,
+          "y": 924,
+          "w": 217,
+          "h": 282
+        },
+        {
+          "src": "o-groom-haldi-13.webp",
+          "cls": "objects",
+          "x": 977,
+          "y": 1076,
+          "w": 14,
+          "h": 43
+        },
+        {
+          "src": "o-groom-haldi-14.webp",
+          "cls": "canopy",
+          "x": 0,
+          "y": 0,
+          "w": 625,
+          "h": 552,
+          "side": "l"
+        },
+        {
+          "src": "o-groom-haldi-15.webp",
+          "cls": "canopy",
+          "x": 950,
+          "y": 0,
+          "w": 304,
+          "h": 591,
+          "side": "r"
+        },
+        {
+          "src": "o-groom-haldi-16.webp",
+          "cls": "flowers",
+          "x": 0,
+          "y": 674,
+          "w": 660,
+          "h": 580,
+          "side": "l"
+        },
+        {
+          "src": "o-groom-haldi-17.webp",
+          "cls": "flowers",
+          "x": 834,
+          "y": 683,
+          "w": 420,
+          "h": 539,
+          "side": "r"
+        }
+      ],
+      "groom-mehendi": [
+        {
+          "src": "o-groom-mehendi-00.webp",
+          "cls": "curtains",
+          "x": 28,
+          "y": 32,
+          "w": 156,
+          "h": 317
+        },
+        {
+          "src": "o-groom-mehendi-01.webp",
+          "cls": "curtains",
+          "x": 1123,
+          "y": 76,
+          "w": 131,
+          "h": 269
+        },
+        {
+          "src": "o-groom-mehendi-02.webp",
+          "cls": "curtains",
+          "x": 0,
+          "y": 409,
+          "w": 64,
+          "h": 406
+        },
+        {
+          "src": "o-groom-mehendi-03.webp",
+          "cls": "lanterns",
+          "x": 287,
+          "y": 112,
+          "w": 50,
+          "h": 121
+        },
+        {
+          "src": "o-groom-mehendi-04.webp",
+          "cls": "lanterns",
+          "x": 144,
+          "y": 152,
+          "w": 57,
+          "h": 145
+        },
+        {
+          "src": "o-groom-mehendi-05.webp",
+          "cls": "tall",
+          "x": 1152,
+          "y": 1012,
+          "w": 102,
+          "h": 219
+        },
+        {
+          "src": "o-groom-mehendi-06.webp",
+          "cls": "tall",
+          "x": 0,
+          "y": 1035,
+          "w": 99,
+          "h": 204
+        },
+        {
+          "src": "o-groom-mehendi-07.webp",
+          "cls": "objects",
+          "x": 84,
+          "y": 1030,
+          "w": 494,
+          "h": 195
+        },
+        {
+          "src": "o-groom-mehendi-08.webp",
+          "cls": "objects",
+          "x": 1024,
+          "y": 1066,
+          "w": 146,
+          "h": 151
+        },
+        {
+          "src": "o-groom-mehendi-09.webp",
+          "cls": "objects",
+          "x": 185,
+          "y": 1166,
+          "w": 110,
+          "h": 82
+        },
+        {
+          "src": "o-groom-mehendi-10.webp",
+          "cls": "objects",
+          "x": 147,
+          "y": 1211,
+          "w": 36,
+          "h": 34
+        },
+        {
+          "src": "o-groom-mehendi-11.webp",
+          "cls": "objects",
+          "x": 1172,
+          "y": 1213,
+          "w": 44,
+          "h": 20
+        },
+        {
+          "src": "o-groom-mehendi-12.webp",
+          "cls": "objects",
+          "x": 60,
+          "y": 1221,
+          "w": 24,
+          "h": 21
+        },
+        {
+          "src": "o-groom-mehendi-13.webp",
+          "cls": "canopy",
+          "x": 0,
+          "y": 0,
+          "w": 705,
+          "h": 551,
+          "side": "l"
+        },
+        {
+          "src": "o-groom-mehendi-14.webp",
+          "cls": "canopy",
+          "x": 963,
+          "y": 0,
+          "w": 291,
+          "h": 507,
+          "side": "r"
+        },
+        {
+          "src": "o-groom-mehendi-15.webp",
+          "cls": "flowers",
+          "x": 0,
+          "y": 646,
+          "w": 488,
+          "h": 608,
+          "side": "l"
+        },
+        {
+          "src": "o-groom-mehendi-16.webp",
+          "cls": "flowers",
+          "x": 900,
+          "y": 647,
+          "w": 354,
+          "h": 607,
+          "side": "r"
+        }
+      ],
+      "p8": [
+        {
+          "src": "o-p8-00.webp",
+          "cls": "curtains",
+          "x": 252,
+          "y": 0,
+          "w": 169,
+          "h": 194
+        },
+        {
+          "src": "o-p8-01.webp",
+          "cls": "curtains",
+          "x": 422,
+          "y": 0,
+          "w": 129,
+          "h": 167
+        },
+        {
+          "src": "o-p8-02.webp",
+          "cls": "curtains",
+          "x": 698,
+          "y": 0,
+          "w": 152,
+          "h": 193
+        },
+        {
+          "src": "o-p8-03.webp",
+          "cls": "curtains",
+          "x": 843,
+          "y": 0,
+          "w": 169,
+          "h": 204
+        },
+        {
+          "src": "o-p8-04.webp",
+          "cls": "curtains",
+          "x": 0,
+          "y": 93,
+          "w": 92,
+          "h": 467
+        },
+        {
+          "src": "o-p8-05.webp",
+          "cls": "curtains",
+          "x": 1161,
+          "y": 92,
+          "w": 93,
+          "h": 466
+        },
+        {
+          "src": "o-p8-06.webp",
+          "cls": "curtains",
+          "x": 106,
+          "y": 225,
+          "w": 42,
+          "h": 198
+        },
+        {
+          "src": "o-p8-07.webp",
+          "cls": "curtains",
+          "x": 1112,
+          "y": 225,
+          "w": 37,
+          "h": 195
+        },
+        {
+          "src": "o-p8-08.webp",
+          "cls": "lanterns",
+          "x": 585,
+          "y": 47,
+          "w": 85,
+          "h": 249
+        },
+        {
+          "src": "o-p8-09.webp",
+          "cls": "lanterns",
+          "x": 521,
+          "y": 84,
+          "w": 14,
+          "h": 56
+        },
+        {
+          "src": "o-p8-10.webp",
+          "cls": "lanterns",
+          "x": 216,
+          "y": 163,
+          "w": 17,
+          "h": 125
+        },
+        {
+          "src": "o-p8-11.webp",
+          "cls": "lanterns",
+          "x": 1022,
+          "y": 162,
+          "w": 17,
+          "h": 126
+        },
+        {
+          "src": "o-p8-12.webp",
+          "cls": "lanterns",
+          "x": 282,
+          "y": 185,
+          "w": 82,
+          "h": 164
+        },
+        {
+          "src": "o-p8-13.webp",
+          "cls": "lanterns",
+          "x": 890,
+          "y": 186,
+          "w": 81,
+          "h": 159
+        },
+        {
+          "src": "o-p8-14.webp",
+          "cls": "objects",
+          "x": 923,
+          "y": 806,
+          "w": 331,
+          "h": 417
+        },
+        {
+          "src": "o-p8-15.webp",
+          "cls": "objects",
+          "x": 0,
+          "y": 946,
+          "w": 415,
+          "h": 308
+        },
+        {
+          "src": "o-p8-16.webp",
+          "cls": "canopy",
+          "x": 0,
+          "y": 0,
+          "w": 886,
+          "h": 690,
+          "side": "l"
+        },
+        {
+          "src": "o-p8-17.webp",
+          "cls": "canopy",
+          "x": 884,
+          "y": 0,
+          "w": 370,
+          "h": 690,
+          "side": "r"
+        },
+        {
+          "src": "o-p8-18.webp",
+          "cls": "flowers",
+          "x": 0,
+          "y": 706,
+          "w": 547,
+          "h": 548,
+          "side": "l"
+        },
+        {
+          "src": "o-p8-19.webp",
+          "cls": "flowers",
+          "x": 714,
+          "y": 706,
+          "w": 540,
+          "h": 548,
+          "side": "r"
+        }
+      ]
+    }
+  },
+  "slug": "vivaan-kavya",
+  "family": "popbook"
+}
